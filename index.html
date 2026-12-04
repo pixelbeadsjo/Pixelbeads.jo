@@ -1,11 +1,20 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kharazeh | خرزة - عالمك يتحول لفن بكسل 👾</title>
-  <!-- استيراد خط عربي عصري وخط بكسل -->
-  <link href="https://googleapis.com" rel="stylesheet">
+
+  <title>Kharazeh | خرزة - Handmade Pixel Art</title>
+
+  <meta name="description" content="Kharazeh is a Jordanian handmade pixel art accessories business specializing in thermal bead creations, keychains and personalized gifts.">
+  <meta name="author" content="Kharazeh">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+
   <style>
     :root {
       --bg-color: #fff8f0;
@@ -23,16 +32,18 @@
       font-family: 'Cairo', sans-serif;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       background-color: var(--bg-color);
       color: var(--dark);
-      /* خلفية مربعات بكسل خفيفة */
       background-image: radial-gradient(#e0d6cc 1.5px, transparent 1.5px);
       background-size: 24px 24px;
-      line-height: 1.6;
+      line-height: 1.7;
     }
 
-    /* الهيدر */
     header {
       background-color: var(--white);
       padding: 15px 5%;
@@ -43,6 +54,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
+      gap: 15px;
     }
 
     .logo {
@@ -56,7 +68,7 @@
 
     .logo span {
       font-family: 'Press Start 2P', cursive;
-      font-size: 0.9rem;
+      font-size: 0.65rem;
       color: var(--dark);
     }
 
@@ -67,16 +79,15 @@
       padding: 8px 18px;
       font-weight: 700;
       border: 3px solid var(--dark);
-      box-shadow: 4px 4px 0px var(--dark);
-      transition: transform 0.1s;
+      box-shadow: 4px 4px 0 var(--dark);
+      transition: 0.15s;
     }
 
     .nav-btn:hover {
       transform: translate(2px, 2px);
-      box-shadow: 2px 2px 0px var(--dark);
+      box-shadow: 2px 2px 0 var(--dark);
     }
 
-    /* القسم الرئيسي Hero */
     .hero {
       text-align: center;
       padding: 70px 20px;
@@ -98,7 +109,7 @@
       font-size: 2.8rem;
       font-weight: 900;
       margin-bottom: 15px;
-      line-height: 1.3;
+      line-height: 1.4;
     }
 
     .hero h1 span {
@@ -108,9 +119,8 @@
     .hero p {
       font-size: 1.2rem;
       color: #555;
-      margin-bottom: 30px;
+      margin: 0 auto 30px;
       max-width: 650px;
-      margin-inline: auto;
     }
 
     .cta-group {
@@ -128,16 +138,16 @@
       font-size: 1.1rem;
       font-weight: 900;
       border: 3px solid var(--dark);
-      box-shadow: 5px 5px 0px var(--dark);
+      box-shadow: 5px 5px 0 var(--dark);
       transition: 0.15s;
+      display: inline-block;
     }
 
     .btn-primary:hover {
       transform: translate(3px, 3px);
-      box-shadow: 2px 2px 0px var(--dark);
+      box-shadow: 2px 2px 0 var(--dark);
     }
 
-    /* قسم المميزات */
     .features {
       padding: 50px 5%;
       max-width: 1100px;
@@ -161,7 +171,7 @@
       background: var(--white);
       padding: 25px;
       border: 3px solid var(--dark);
-      box-shadow: 6px 6px 0px var(--dark);
+      box-shadow: 6px 6px 0 var(--dark);
       text-align: center;
     }
 
@@ -176,7 +186,6 @@
       color: var(--primary);
     }
 
-    /* قسم الأفكار والمنتجات */
     .products {
       background-color: var(--white);
       border-top: 4px solid var(--dark);
@@ -189,7 +198,6 @@
       background: var(--bg-color);
       border: 3px solid var(--dark);
       padding: 20px;
-      border-radius: 0;
     }
 
     .product-tag h4 {
@@ -197,7 +205,6 @@
       margin-bottom: 8px;
     }
 
-    /* قسم خطوات الطلب */
     .steps {
       padding: 60px 5%;
       max-width: 900px;
@@ -212,10 +219,55 @@
       margin-bottom: 15px;
       font-weight: 700;
       font-size: 1.1rem;
-      box-shadow: 4px 4px 0px var(--dark);
+      box-shadow: 4px 4px 0 var(--dark);
     }
 
-    /* الفوتر */
+    /* Contact Section */
+
+    .contact {
+      padding: 60px 5%;
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .contact-card {
+      background: var(--white);
+      border: 3px solid var(--dark);
+      box-shadow: 6px 6px 0 var(--dark);
+      padding: 30px 20px;
+      margin-top: 25px;
+    }
+
+    .contact-card h3 {
+      font-size: 1.6rem;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+
+    .contact-card p {
+      font-size: 1.05rem;
+      margin: 15px 0;
+      direction: ltr;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-card a {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .contact-card a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-label {
+      font-weight: 900;
+      color: var(--dark);
+      margin-right: 8px;
+    }
+
     footer {
       background-color: var(--dark);
       color: var(--white);
@@ -231,98 +283,247 @@
     }
 
     @media (max-width: 600px) {
-      .hero h1 { font-size: 2rem; }
-      .logo span { display: none; }
+      header {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .logo span {
+        font-size: 0.55rem;
+      }
+
+      .section-title {
+        font-size: 1.6rem;
+      }
+
+      .nav-btn {
+        font-size: 0.85rem;
+      }
     }
   </style>
 </head>
+
 <body>
 
-  <!-- الشريط العلوي -->
+  <!-- Header -->
+
   <header>
     <div class="logo">
       👾 خرزة <span>PIXELBEADS.JO</span>
     </div>
-    <a href="https://www.instagram.com/pixelbeads.jo/" target="_blank" class="nav-btn">
+
+    <a href="https://www.instagram.com/pixelbeads.jo/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="nav-btn">
       اطلب الآن عبر إنستغرام 🛍️
     </a>
   </header>
 
-  <!-- القسم الترحيبي -->
+  <!-- Hero Section -->
+
   <section class="hero">
-    <div class="badge">🇯🇴 أول متجر لفن الخرز الحراري في الأردن</div>
-    <h1>حوّل عالمك وشخصياتك المفضلة إلى <span>فن بكسل</span> ملموس! ✨</h1>
+    <div class="badge">
+      🇯🇴 Handmade Pixel Art from Jordan
+    </div>
+
+    <h1>
+      حوّل عالمك وشخصياتك المفضلة إلى
+      <span>فن بكسل</span> ملموس! ✨
+    </h1>
+
     <p>
-      في <strong>خرزة (Kharazeh)</strong> نصنع لك قطعاً وإكسسوارات يدوية فريدة حبة بحبة بكل حب وإتقان، لتضيف لمسة لطيفة ومميزة على مفاتيحك، حقيبتك، أو مكتبك.
+      في <strong>خرزة (Kharazeh)</strong> نصنع قطعاً وإكسسوارات
+      يدوية فريدة باستخدام الخرز الحراري، حبة بحبة،
+      لنضيف لمسة مميزة على مفاتيحك وحقيبتك ومكتبك.
     </p>
+
     <div class="cta-group">
-      <a href="https://www.instagram.com/pixelbeads.jo/" target="_blank" class="btn-primary">
+      <a href="https://www.instagram.com/pixelbeads.jo/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="btn-primary">
         تصفح أعمالنا على إنستغرام 📸
       </a>
     </div>
   </section>
 
-  <!-- لماذا تختار خرزة؟ -->
+  <!-- Features -->
+
   <section class="features">
     <h2 class="section-title">ليش قطع خرزة غير؟ 💖</h2>
+
     <div class="grid">
+
       <div class="card">
         <div class="icon">🎨</div>
         <h3>تصميم حسب طلبك</h3>
-        <p>عندك صورة معينة، شخصية كرتونية، أو فكرة ببالك؟ ابعتلنا إياها وبنحولها لقطعة بكسل خاصة فيك وحدك!</p>
+        <p>
+          عندك صورة معينة أو فكرة ببالك؟
+          ابعتلنا إياها وبنحولها لقطعة بكسل مميزة.
+        </p>
       </div>
+
       <div class="card">
         <div class="icon">🖐️</div>
-        <h3>صناعة يدوية 100%</h3>
-        <p>كل قطعة يتم ترتيب خرزاتها يدوياً بدقة عالية وتثبيتها بعناية لضمان متانة وجودة تدوم طويلاً.</p>
+        <h3>صناعة يدوية</h3>
+        <p>
+          يتم ترتيب الخرز يدوياً بعناية ودقة
+          لإنتاج إكسسوارات فريدة.
+        </p>
       </div>
+
       <div class="card">
         <div class="icon">🎁</div>
-        <h3>هدية مثالية ومبتكرة</h3>
-        <p>إذا بتدور على هدية لطيفة وغير تقليدية لأصدقائك أو لنفسك، قطع البكسل بتفرّح القلب بكل تفصيلة.</p>
+        <h3>هدايا مميزة</h3>
+        <p>
+          إكسسوارات لطيفة ومبتكرة تناسب الهدايا
+          والاستخدام اليومي.
+        </p>
       </div>
+
     </div>
   </section>
 
-  <!-- أفكار المنتجات -->
+  <!-- Products -->
+
   <section class="products">
     <div style="max-width: 1100px; margin: 0 auto;">
-      <h2 class="section-title">شو بنقدر نصمملك؟ 🧩</h2>
+
+      <h2 class="section-title">
+        شو بنقدر نصمملك؟ 🧩
+      </h2>
+
       <div class="grid">
+
         <div class="product-tag">
           <h4>🔑 ميداليات مفاتيح وتعليقات حقائب</h4>
-          <p>شخصيات أنمي، ألعاب مثل Minecraft، أو أشكال فواكه وقلوب لطيفة تزين أغراضك اليومية.</p>
+          <p>
+            شخصيات وأشكال لطيفة تزين أغراضك اليومية.
+          </p>
         </div>
+
         <div class="product-tag">
-          <h4>👾 شخصيات كرتونية (Hello Kitty & Friends)</h4>
-          <p>تشكيلة واسعة من الشخصيات المحبوبة بألوان زاهية وتفاصيل دقيقة تلفت الأنظار.</p>
+          <h4>👾 شخصيات كرتونية</h4>
+          <p>
+            تصاميم متنوعة بألوان زاهية وتفاصيل دقيقة.
+          </p>
         </div>
+
         <div class="product-tag">
           <h4>🖼️ ديكورات للمكتب والغرفة</h4>
-          <p>قطع فنية صغيرة تضعها على مكتبك أو تعلقها لتعطي طاقة إيجابية ولمسة Retro جميلة.</p>
+          <p>
+            قطع فنية صغيرة تضيف لمسة جميلة لمساحتك.
+          </p>
         </div>
+
       </div>
     </div>
   </section>
 
-  <!-- كيف تطلب؟ -->
+  <!-- Ordering Steps -->
+
   <section class="steps">
-    <h2 class="section-title">كيف تطلب قطعتك في 3 خطوات؟ 🚀</h2>
-    <div class="step-box">1️⃣ ادخل على حسابنا في إنستغرام <strong>@pixelbeads.jo</strong> وخذ جولة بالتصاميم.</div>
-    <div class="step-box">2️⃣ ابعتلنا رسالة على الخاص (DM) بالشكل أو الصورة اللي حابب ننفذها.</div>
-    <div class="step-box">3️⃣ بنجهز قطعتك بكل حب وبنوصلك إياها وين ما كنت في الأردن! 🇯🇴</div>
+    <h2 class="section-title">
+      كيف تطلب قطعتك؟ 🚀
+    </h2>
+
+    <div class="step-box">
+      1️⃣ ادخل على حسابنا في إنستغرام
+      @pixelbeads.jo
+    </div>
+
+    <div class="step-box">
+      2️⃣ ابعتلنا رسالة بالشكل أو الصورة اللي حابب ننفذها.
+    </div>
+
+    <div class="step-box">
+      3️⃣ بنجهز قطعتك وبنرتب توصيلها داخل الأردن.
+    </div>
+
     <br>
-    <a href="https://www.instagram.com/pixelbeads.jo/" target="_blank" class="btn-primary">
-      ابعت صورتك بالدايركت الآن 💬
+
+    <a href="https://www.instagram.com/pixelbeads.jo/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn-primary">
+      تواصل معنا الآن 💬
     </a>
   </section>
 
-  <!-- التذييل -->
+  <!-- Contact Information -->
+
+  <section class="contact" id="contact">
+
+    <h2 class="section-title">
+      تواصلوا معنا 💌
+    </h2>
+
+    <div class="contact-card">
+
+      <h3>KHARAZEH | خرزة</h3>
+
+      <p>
+        <span class="contact-label">Email:</span>
+        <a href="mailto:sarahbibars07@gmail.com">
+          sarahbibars07@gmail.com
+        </a>
+      </p>
+
+      <p>
+        <span class="contact-label">Phone:</span>
+        <a href="tel:0791624882">
+          0791624882
+        </a>
+      </p>
+
+      <p>
+        <span class="contact-label">Instagram:</span>
+        <a href="https://www.instagram.com/pixelbeads.jo/"
+           target="_blank"
+           rel="noopener noreferrer">
+          @pixelbeads.jo
+        </a>
+      </p>
+
+      <p>
+        <span class="contact-label">Location:</span>
+        Amman, Jordan
+      </p>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+
   <footer>
-    <p>صُنع بكل حب في عمّان، الأردن 🇯🇴</p>
-    <p style="margin-top: 10px;">
-      تابعونا واطلبوا الآن عبر: <a href="https://www.instagram.com/pixelbeads.jo/" target="_blank">@pixelbeads.jo</a>
+
+    <h3>KHARAZEH | خرزة 👾</h3>
+
+    <p>Handmade Pixel Art Accessories</p>
+
+    <p>Made with love in Amman, Jordan 🇯🇴</p>
+
+    <p style="margin-top: 15px;">
+      <a href="https://www.instagram.com/pixelbeads.jo/"
+         target="_blank"
+         rel="noopener noreferrer">
+        @pixelbeads.jo
+      </a>
     </p>
+
+    <p style="margin-top: 15px; font-size: 0.85rem;">
+      © 2026 Kharazeh. All Rights Reserved.
+    </p>
+
   </footer>
 
 </body>
